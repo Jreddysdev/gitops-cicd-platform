@@ -1,0 +1,11 @@
+# Install only after explicit cloud approval, in namespace external-secrets.
+# Use a compatible External Secrets chart release that supports external-secrets.io/v1.
+fullnameOverride: verification-external-secrets
+controllerClass: verification
+scopedNamespace: verification
+scopedRBAC: true
+processClusterStore: false
+processClusterExternalSecret: false
+serviceAccount:
+  create: true
+  name: verification-secret-reader
