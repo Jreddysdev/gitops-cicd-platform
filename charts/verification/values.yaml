@@ -4,3 +4,7 @@ databaseUrl: jdbc:postgresql://postgres:5432/verification
 existingSecret: verification-runtime
 eventsEnabled: false
 kafkaBootstrapServers: kafka:9092
+externalSecrets:
+  enabled: false
+  region: us-east-1
+  remoteKey: portfolio/verification/runtime
