@@ -1,0 +1,15 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: credit-verification
+  namespace: argocd
+spec:
+  project: verification-lab
+  source:
+    repoURL: https://github.com/Jreddysdev/gitops-cicd-platform.git
+    targetRevision: main
+    path: charts/verification
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: verification
+  # Manual sync only; supply reviewed image digests and runtime values first.
