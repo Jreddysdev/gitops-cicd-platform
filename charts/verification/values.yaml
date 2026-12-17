@@ -1,0 +1,6 @@
+apiImage: credit-verification-api:local
+webImage: credit-verification-web:local
+databaseUrl: jdbc:postgresql://postgres:5432/verification
+existingSecret: verification-runtime
+eventsEnabled: false
+kafkaBootstrapServers: kafka:9092
